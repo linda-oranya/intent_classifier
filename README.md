@@ -90,7 +90,7 @@ This module contains:
 
 - evaluate_model – fit and metrics including p50/p95 latency and model size
 
-It is important to check that your notebooks imports from src/aurora_utils.py. If needed, add src to sys.path. (sample usage can be found in the model notebooks import cell)
+Note: Check that your notebooks imports from src/aurora_utils.py as most functions used in the notebooks are called from it. You can also add src to sys.path (sample usage can be found in the model notebooks import cell).
 
 ### How to Run the Notebooks
 
