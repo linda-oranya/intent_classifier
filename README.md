@@ -2,6 +2,8 @@
 
 **Goal: Build a lightweight, cost-efficient classifier that maps a customer’s message to one of ≥ six business intents, with ~1s per-message latency (or better), using only the provided dataset.**
 
+Solution is deployed here: https://intent-classifier-keio.onrender.com (more details below)
+
 ### Business Problem & Constraints
 
 - Input: raw customer text (email/chat message).
@@ -140,13 +142,13 @@ The exploratory analysis also exposed me to various ways that text data can be e
 
 The best model from the result deployed and suggested for implementation is the Improved Word+Char TF-IDF + Linear SVM.
 
-### Deployment & Cost
+### Deployment
 
 Inference: CPU-only, milliseconds per prediction.
 
 Model Size: small-size MBs.
 
-Serving: simple Streamlit UI.
+Serving: simple Streamlit UI, deployed on render app and can be accessed here: https://intent-classifier-keio.onrender.com
 
 ### License / Notes
 
