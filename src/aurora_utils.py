@@ -18,21 +18,11 @@ def normalize_for_dedup(text: str) -> str:
     s = re.sub(r"\s+", " ", s).strip()
     return s
 
-placeholder_re = re.compile(r"\{\{.*?\}\}")
-
-def normalize_for_dedup(text: str) -> str:
-    """Remove placeholders, normalize to letters/spaces, squash whitespace."""
-    s = "" if pd.isna(text) else str(text).lower()
-    s = _placeholder_re.sub(" ", s)   
-    s = re.sub(r"[^a-z\s]", " ", s)
-    s = re.sub(r"\s+", " ", s).strip()
-    return s
-
 def deduplicate_dataset(
     df: pd.DataFrame,
     instruction_col: str = "instruction",
     intent_col: str = "intent",
-    conflict_strategy: str = "drop"  # or "majority" but drop is used as default
+    conflict_strategy: str = "drop"  # "majority" could also be used, but drop is used here as the default
 ):
     """
     - Drop duplicates with the same normalized instruction, intent
