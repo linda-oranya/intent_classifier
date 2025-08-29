@@ -86,7 +86,7 @@ This module contains:
 
 - deduplicate_dataset – deduplicating of dataset and conflict handling
 
-- TextCleaner – per-sample cleaner, used in pipelines
+- TextCleaner – per sample cleaner, used in pipelines
 
 - evaluate_model – fit and metrics including p50/p95 latency and model size
 
