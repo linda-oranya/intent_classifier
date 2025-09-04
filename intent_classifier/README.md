@@ -46,6 +46,7 @@ The summarized key EDA insights are (more details can be found in the EDA notebo
 .
 
 ├── data/
+
     └──Bitext_Sample_Customer_Support_Training_Dataset_27K_responses-v11.csv
 
 ├── notebooks/
@@ -76,12 +77,14 @@ python -m venv .venv
 source .venv/bin/activate      ( on Windows: .venv\Scripts\activate)
 
 pip install -U pip
+
 pip install -r requirements.txt
 
 
 ### Utilities
 The reusable functions are saved in the aurora_utils.py which can be found in the src folder.
 This module contains:
+
 - normalize_for_dedup – normalize text for dedup checks
 
 - deduplicate_dataset – deduplicating of dataset and conflict handling
